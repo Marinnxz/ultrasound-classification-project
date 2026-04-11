@@ -155,10 +155,3 @@ Just re-run. Models with existing checkpoints are skipped automatically.
 
 **Why drop Lseg5,6 and Lseg6 from Level 2?** With 10 and 37 images respectively, there is not enough data for a reliable train/val/test split. These images still contribute to the Liver class in Level 1.
 
-
-
----
-
-## Author
-
-Capstone project — Faculty of [Your Faculty], [Your University], 2026.
