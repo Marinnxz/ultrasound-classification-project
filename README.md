@@ -155,11 +155,7 @@ Just re-run. Models with existing checkpoints are skipped automatically.
 
 **Why drop Lseg5,6 and Lseg6 from Level 2?** With 10 and 37 images respectively, there is not enough data for a reliable train/val/test split. These images still contribute to the Liver class in Level 1.
 
----
 
-## Acknowledgements
-
-Dataset collected from clinical ultrasound examinations. Model architecture based on EfficientNet-B2 (Tan & Le, 2019) with CBAM attention (Woo et al., 2018).
 
 ---
 
